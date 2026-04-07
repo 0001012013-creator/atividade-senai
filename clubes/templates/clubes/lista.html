@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Times</title>
+</head>
+<body>
+    <h1>Times de Futebol</h1>
+    {% for time in times %}
+        <div>
+            <h2>{{ time.nome }}</h2>
+            <p>Cidade: {{ time.cidade }}</p>
+            <p>Estádio: {{ time.estadio }}</p>
+            <p>Fundação: {{ time.fundacao }}</p>
+        </div>
+        <hr>
+    {% empty %}
+        <p>Nenhum time cadastrado.</p>
+    {% endfor %}
+</body>
+</html>
